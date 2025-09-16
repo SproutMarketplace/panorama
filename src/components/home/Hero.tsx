@@ -7,10 +7,11 @@ export default function Hero() {
       <Image
         src="/landing.jpeg"
         alt="Background image of various news sources"
-        className="absolute inset-0 -z-10 h-full w-full object-cover object-right md:object-center"
+        className="absolute inset-0 -z-10 h-full w-full object-cover"
         fill
         priority
       />
+      <div className="absolute inset-0 bg-gray-900/60 mix-blend-multiply" />
       <div
         className="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl"
         aria-hidden="true"
@@ -35,7 +36,7 @@ export default function Hero() {
           }}
         />
       </div>
-      <div className="mx-auto max-w-2xl px-6 lg:px-8">
+      <div className="relative mx-auto max-w-2xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                 See the whole picture.
