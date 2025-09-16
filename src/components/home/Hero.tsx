@@ -3,8 +3,12 @@ import { Button } from "@/components/ui/button";
 export default function Hero() {
   return (
     <div 
-      className="relative overflow-hidden py-24 sm:py-32 text-center rounded-lg bg-cover bg-center"
-      style={{ backgroundImage: "url('/landing.jpeg')" }}
+      className="relative overflow-hidden py-24 sm:py-32 text-center rounded-lg"
+      style={{ 
+        backgroundImage: "url('/landing.jpeg')",
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+      }}
     >
       <div className="absolute inset-0 bg-gray-900/60 mix-blend-multiply" aria-hidden="true" />
       <div className="relative mx-auto max-w-2xl px-6 lg:px-8">
