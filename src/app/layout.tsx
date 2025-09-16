@@ -6,7 +6,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
-  title: 'NewsBalance',
+  title: 'Panorama',
   description: 'A panoramic view of the world\'s events.',
 };
 

@@ -21,7 +21,7 @@ export default function Header() {
         <div className="mr-8 flex items-center">
           <Link href="/" className="flex items-center gap-2">
             <AreaChart className="h-6 w-6 text-primary" />
-            <span className="font-bold text-lg">NewsBalance</span>
+            <span className="font-bold text-lg">Panorama</span>
           </Link>
         </div>
         <nav className="hidden md:flex items-center gap-6 text-sm">
@@ -39,11 +39,11 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end gap-4">
-          <Button variant="outline" className="hidden sm:inline-flex">
-            <Search className="mr-2" />
-            Search
+          <Button variant="ghost" size="icon">
+            <Search className="h-5 w-5" />
+            <span className="sr-only">Search</span>
           </Button>
-           <Button variant="outline" className="hidden sm:inline-flex">
+           <Button variant="outline">
             Trust Score: 85
           </Button>
           <Button>
