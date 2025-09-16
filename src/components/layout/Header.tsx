@@ -1,29 +1,30 @@
 'use client';
 
 import Link from 'next/link';
-import { Scale } from 'lucide-react';
+import { AreaChart, Search, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { usePathname } from 'next/navigation';
-import ProfileButton from '../user/ProfileButton';
+import { Button } from '../ui/button';
 
 export default function Header() {
   const pathname = usePathname();
 
   const navItems = [
-    { href: '/', label: 'Home' },
-    { href: '/reading-lists', label: 'Reading Lists' },
+    { href: '/', label: 'Headlines' },
+    { href: '/analysis', label: 'Analysis' },
+    { href: '/topics', label: 'Topics' },
   ];
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 items-center">
-        <div className="mr-4 flex items-center">
+      <div className="container flex h-16 items-center">
+        <div className="mr-8 flex items-center">
           <Link href="/" className="flex items-center gap-2">
-            <Scale className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline">Panorama</span>
+            <AreaChart className="h-6 w-6 text-primary" />
+            <span className="font-bold text-lg">NewsBalance</span>
           </Link>
         </div>
-        <nav className="flex items-center gap-4 text-sm lg:gap-6">
+        <nav className="hidden md:flex items-center gap-6 text-sm">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -37,8 +38,18 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <div className="flex flex-1 items-center justify-end">
-          <ProfileButton />
+        <div className="flex flex-1 items-center justify-end gap-4">
+          <Button variant="outline" className="hidden sm:inline-flex">
+            <Search className="mr-2" />
+            Search
+          </Button>
+           <Button variant="outline" className="hidden sm:inline-flex">
+            Trust Score: 85
+          </Button>
+          <Button>
+            <User className="mr-2" />
+            Sign In
+          </Button>
         </div>
       </div>
     </header>
