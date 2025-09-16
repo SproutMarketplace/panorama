@@ -46,9 +46,11 @@ export default function Header() {
            <Button variant="outline">
             Trust Score: 85
           </Button>
-          <Button>
-            <User className="mr-2" />
-            Sign In
+          <Button asChild>
+            <Link href="/auth/sign-in">
+              <User className="mr-2" />
+              Sign In
+            </Link>
           </Button>
         </div>
       </div>
