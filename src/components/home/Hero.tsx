@@ -3,12 +3,13 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="relative isolate px-6 pt-14 lg:px-8 text-center bg-background/50">
+    <div className="relative px-6 pt-14 lg:px-8 text-center">
       <Image
         src="/landing.jpeg"
         alt="Background image of various news sources"
         fill
         className="object-cover -z-20"
+        priority
       />
        <div className="absolute inset-0 bg-black/50 -z-10" />
       <div className="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
