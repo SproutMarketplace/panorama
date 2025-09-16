@@ -1,16 +1,20 @@
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export default function Hero() {
   return (
     <div 
       className="relative overflow-hidden py-24 sm:py-32 text-center rounded-lg"
-      style={{ 
-        backgroundImage: "url('/landing.jpeg')",
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-      }}
     >
-      <div className="absolute inset-0 bg-gray-900/60 mix-blend-multiply" aria-hidden="true" />
+      <Image
+        src="/landing.jpeg"
+        alt="A collage of different news sources and headlines"
+        fill
+        className="object-cover"
+        priority
+        data-ai-hint="news collage"
+      />
+      <div className="absolute inset-0 bg-gray-900/60" aria-hidden="true" />
       <div className="relative mx-auto max-w-2xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
             <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
