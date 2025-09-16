@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="relative isolate overflow-hidden bg-gray-900 py-24 sm:py-32 text-center">
+    <div className="relative overflow-hidden bg-gray-900 py-24 sm:py-32 text-center">
       <Image
         src="/landing.jpeg"
         alt="Background image of various news sources"
