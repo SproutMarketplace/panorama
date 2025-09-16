@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <div className="relative h-[500px] w-full rounded-lg overflow-hidden">
       <Image
-        src="/landing.jpeg"
+        src="https://picsum.photos/seed/panorama/1200/800"
         alt="A collage of different news sources and headlines"
         fill
         className="object-cover"
