@@ -1,16 +1,11 @@
 import { Button } from "@/components/ui/button";
-import Image from "next/image";
 
 export default function Hero() {
   return (
-    <div className="relative overflow-hidden bg-gray-900 py-24 sm:py-32 text-center rounded-lg">
-      <Image
-        src="/landing.jpeg"
-        alt="Background image of various news sources"
-        className="absolute inset-0 -z-10 h-full w-full object-cover"
-        fill
-        priority
-      />
+    <div 
+      className="relative overflow-hidden bg-gray-900 py-24 sm:py-32 text-center rounded-lg bg-cover bg-center"
+      style={{ backgroundImage: "url('/landing.jpeg')" }}
+    >
       <div className="absolute inset-0 bg-gray-900/60 mix-blend-multiply" />
       <div
         className="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl"
