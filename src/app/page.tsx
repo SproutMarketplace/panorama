@@ -1,6 +1,8 @@
 import { stories } from '@/lib/mock-data';
 import FeaturedAnalysis from '@/components/news/FeaturedAnalysis';
 import NewsTabs from '@/components/news/NewsTabs';
+import Hero from '@/components/home/Hero';
+import FeatureHighlights from '@/components/home/FeatureHighlights';
 
 
 export default function Home() {
@@ -8,9 +10,13 @@ export default function Home() {
   const otherStories = stories.slice(1);
 
   return (
-    <div className="space-y-12">
-      <FeaturedAnalysis story={featuredStory} />
-      <NewsTabs stories={otherStories} />
-    </div>
+    <>
+      <Hero />
+      <FeatureHighlights />
+      <div className="space-y-12 mt-12">
+        <FeaturedAnalysis story={featuredStory} />
+        <NewsTabs stories={otherStories} />
+      </div>
+    </>
   );
 }
